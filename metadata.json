@@ -1,0 +1,6 @@
+{
+  "name": "Understudy",
+  "description": "AI Roleplay Practice for High-Stakes Real Conversations — rehearse salary negotiations, hard sales calls, and delicate performance reviews with persona-embodied AI and deep feedback.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
